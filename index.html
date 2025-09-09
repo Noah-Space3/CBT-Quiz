@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COS101 CBT Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>COS101 CBT Quiz</h1>
+    <button id="theme-toggle">Switch to Dark Mode</button>
+    
+    <div id="quiz-settings">
+      <label for="question-count">Number of Questions:</label>
+      <select id="question-count">
+        <option value="5">5 Questions</option>
+        <option value="10">10 Questions</option>
+        <option value="20">20 Questions</option>
+        <option value="50">50 Questions</option>
+      </select>
+
+      <label for="time-limit">Time Limit (minutes):</label>
+      <select id="time-limit">
+        <option value="5">5 Minutes</option>
+        <option value="10">10 Minutes</option>
+        <option value="15">15 Minutes</option>
+      </select>
+
+      <button id="start-quiz">Start Quiz</button>
+    </div>
+
+    <div id="quiz-container"></div>
+    <button id="submit-quiz" style="display:none;">Submit Quiz</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
